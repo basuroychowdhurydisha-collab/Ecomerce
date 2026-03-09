@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Simple E-Commerce Store</title>
+<style>
+body{
+font-family: Arial;
+text-align:center;
+background:#f4f4f4;
+}
+.product{
+border:1px solid #ddd;
+padding:20px;
+margin:20px;
+display:inline-block;
+background:white;
+}
+button{
+background:green;
+color:white;
+padding:10px;
+border:none;
+}
+</style>
+</head>
+
+
+<body>
+
+
+<h1>My Online Store</h1>
+
+
+<div class="product">
+<h2>Wireless Headphones</h2>
+<p>Price: ₹1999</p>
+<button>Add to Cart</button>
+</div>
+
+
+<div class="product">
+<h2>Smart Watch</h2>
+<p>Price: ₹2499</p>
+<button>Add to Cart</button>
+</div>
+
+
+<div class="product">
+<h2>Bluetooth Speaker</h2>
+<p>Price: ₹1499</p>
+<button>Add to Cart</button>
+</div>
+
+
+</body>
+</html>
